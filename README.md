@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   <a href="https://github.com/rushbyte00/block-clicker">
     <img src="docs/assets/title.svg" alt="Block Clicker — animated pixel-art style banner" width="100%" />
   </a>
@@ -13,7 +13,7 @@
     built with React, TypeScript, Tailwind CSS, Vite and Electron.
   </p>
   <p>
-    <a href="https://github.com/rushbyte00/block-clicker/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/rushbyte00/block-clicker?style=flat-square&color=7c6bff&label=release" /></a>
+    <a href="https://github.com/rushbyte00/block-clicker/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/rushbyte00/block-clicker?style=flat-square&color=7c6bff&label=release&cacheSeconds=60" /></a>
     <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-38bdf8?style=flat-square" />
     <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20x64-0078d7?style=flat-square" />
     <img alt="Installer size" src="https://img.shields.io/badge/installer-78.01%20MB-22c55e?style=flat-square" />
