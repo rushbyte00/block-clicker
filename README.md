@@ -472,6 +472,21 @@ block-clicker/
 Generated folders such as `node_modules/`, `dist/`, `release/` and `.wrangler/`
 are not committed — see [`.gitignore`](.gitignore).
 
+### Repository files
+
+| File | Purpose |
+| --- | --- |
+| [`README.md`](README.md) | Project introduction, features, screenshots, installation |
+| [`LICENSE`](LICENSE) | Defines usage and distribution rights |
+| [`.gitignore`](.gitignore) | Prevents unnecessary files from being committed |
+| [`CHANGELOG.md`](CHANGELOG.md) | Tracks version changes |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Explains how people can contribute |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Establishes community standards |
+| [`SECURITY.md`](SECURITY.md) | Explains vulnerability reporting |
+| [`SUPPORT.md`](SUPPORT.md) | Explains where users can get help |
+| [`.editorconfig`](.editorconfig) | Maintains consistent formatting |
+| [`.gitattributes`](.gitattributes) | Controls Git file handling |
+
 ---
 
 ## 🛠️ Building from source
