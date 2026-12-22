@@ -1,0 +1,65 @@
+{
+  "name": "block-clicker",
+  "productName": "Block Clicker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Block Clicker — a polished idle block-mining simulator for Windows and the web.",
+  "license": "MIT",
+  "author": "RustByte",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:dev": "npm run build && electron .",
+    "pack": "npm run build && electron-builder --win dir",
+    "installer": "node scripts/build-installer.mjs",
+    "dist": "npm run pack && npm run installer"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "clsx": "2.1.1",
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3",
+    "framer-motion": "^13.0.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwind-merge": "3.4.0",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "7.3.2",
+    "vite-plugin-singlefile": "2.3.0"
+  },
+  "build": {
+    "appId": "com.blockclicker.app",
+    "productName": "Block Clicker",
+    "copyright": "Copyright 2026 RustByte",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/icon.ico",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "dir",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "requestedExecutionLevel": "asInvoker",
+      "legalTrademarks": "Block Clicker"
+    }
+  }
+}

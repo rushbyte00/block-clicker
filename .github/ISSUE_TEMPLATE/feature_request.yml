@@ -1,0 +1,55 @@
+name: 💡 Feature request
+description: Suggest an idea or improvement for Block Clicker.
+title: "feat: "
+labels: ["enhancement", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea! Great suggestions explain the problem first,
+        then the solution — and keep the game's balance and offline-first
+        nature in mind.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem or opportunity does this address?
+      description: Is your request related to a frustration, a balance gap, or a new experience?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Describe the solution you would like
+      description: What should happen? Include numbers, UI layout sketches, or Roblox-style references if helpful.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any other ways to solve the problem, and why this one is better.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Gameplay & balance
+        - Rebirth / Ascension
+        - Pets & eggs
+        - Worlds
+        - Store & rewards
+        - UI / themes / accessibility
+        - Desktop app & installer
+        - Leaderboard / backend
+        - Documentation / tooling
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and this has not been suggested yet.
+          required: true
+        - label: I am willing to help test or implement this if guidance is available.

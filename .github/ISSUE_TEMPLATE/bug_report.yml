@@ -1,0 +1,84 @@
+name: 🐛 Bug report
+description: Something is broken or behaving unexpectedly.
+title: "bug: "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make Block Clicker better! Please fill in as much
+        detail as you can. For security issues, use the **Security** tab
+        instead — do not file them publicly.
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: Shown in the installer filename and in the in-game About dialog.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where did this happen?
+      options:
+        - Windows installer / desktop app
+        - Browser (npm run dev / preview)
+        - Built from source
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the Rebirth tab
+        2. Save up 16.8M coins
+        3. Click the ×3 rebirth option
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recordings
+      description: Drag and drop images or a short clip here if the issue is visual.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console errors or save details
+      description: If running from source, paste any browser console errors. Do not attach personal save files unless asked.
+      render: shell
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options:
+        - Dark
+        - Light (Daybreak)
+        - Both
+        - Not applicable
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and this has not been reported yet.
+          required: true
+        - label: I am using the latest release.
+          required: true

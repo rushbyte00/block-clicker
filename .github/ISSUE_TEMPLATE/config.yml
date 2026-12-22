@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions & ideas
+    url: https://github.com/rushbyte00/block-clicker/discussions
+    about: Ask questions, share saves, and discuss ideas with the community.
+  - name: 🛡️ Report a security vulnerability
+    url: https://github.com/rushbyte00/block-clicker/security/advisories/new
+    about: Report security issues privately — please do not open a public issue.
+  - name: 📖 Support guide
+    url: https://github.com/rushbyte00/block-clicker/blob/main/SUPPORT.md
+    about: Installation help, save locations, and frequently asked questions.

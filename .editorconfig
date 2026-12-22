@@ -1,0 +1,31 @@
+root = true
+
+# Defaults for all files
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+# Markdown keeps trailing spaces meaningful (hard line breaks)
+[*.md]
+trim_trailing_whitespace = false
+
+# Explicit types for tools that ignore the default
+[*.{ts,tsx,js,jsx,mjs,cjs,json,css,html,yml,yaml}]
+indent_style = space
+indent_size = 2
+
+[*.{yml,yaml}]
+indent_size = 2
+
+[*.cjs]
+indent_size = 2
+
+[*.svg]
+indent_size = 2
+
+[LICENSE]
+insert_final_newline = true
